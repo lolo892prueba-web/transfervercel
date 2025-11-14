@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transferencia de Archivos Local</title>
+    
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Transferencia de Archivos</h1>
+        <p class="subtitle">Selecciona archivos en un dispositivo para descargarlos en otro.</p>
+
+        <!-- Este 'label' actúa como el botón visible para el usuario -->
+        <label for="fileInput" class="file-label">Seleccionar Archivos</label>
+        
+        <!-- El input real está oculto pero es necesario para la funcionalidad -->
+        <input type="file" id="fileInput" multiple>
+
+        <!-- Aquí se mostrará la lista de archivos seleccionados -->
+        <div id="fileList">
+            <div id="placeholder">
+                <p>Los archivos que selecciones aparecerán aquí como enlaces de descarga.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enlace al script externo -->
+    <script src="script.js"></script>
+
+</body>
+</html>

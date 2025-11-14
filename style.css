@@ -1,0 +1,88 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinea arriba para ver el contenido al cargar */
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+.container {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+h1 {
+    color: #0d6efd; /* Un azul más moderno */
+    margin-bottom: 10px;
+}
+.subtitle {
+    color: #6c757d;
+    margin-bottom: 25px;
+}
+/* Oculta el input de archivo por defecto, usaremos la etiqueta 'label' para activarlo */
+#fileInput {
+    display: none;
+}
+.file-label {
+    background-color: #0d6efd;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+.file-label:hover {
+    background-color: #0b5ed7;
+}
+.file-label:active {
+    transform: scale(0.98); /* Efecto de clic */
+}
+#fileList {
+    margin-top: 25px;
+    text-align: left;
+}
+#fileList a {
+    display: flex; /* Usamos flexbox para alinear mejor */
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #dee2e6;
+    word-break: break-all;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+#fileList a:hover {
+    background-color: #e9ecef;
+    border-color: #adb5bd;
+}
+.file-info {
+    flex-grow: 1;
+}
+.file-name {
+    font-weight: 500;
+}
+.file-size {
+    font-size: 0.85em;
+    color: #6c757d;
+}
+#placeholder {
+    color: #6c757d;
+    padding: 20px;
+    border: 2px dashed #ced4da;
+    border-radius: 5px;
+    text-align: center;
+}
